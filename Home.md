@@ -1,0 +1,3 @@
+Welcome to the BootstrapExtended wiki!
+
+It's an **extension**! BootstrapExtended is a library that contains certain HTML elements that are not currently in the full [Bootstrap library](https://getbootstrap.com/), like check-boxes, radio buttons, **selects** and more. It's currently in development, but soon it will be ready for real projects. It's development purpose is to help developers work with Bootstrap with **as little** dependencies **as possible**.
