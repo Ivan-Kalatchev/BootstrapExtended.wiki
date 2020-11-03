@@ -2,9 +2,15 @@ Want to add BootstrapExtended to your project? Happy to hear that!
 
 # NPM
 
-Bootstrap is available on npm. You can download it from there.
+BootstrapExtended is available on npm. You can download it from there.
 
 `> npm i bootstrap-extended`
+
+## Github NPM
+
+BootstrapExtended is also available on GitHub Packages, you can download it as it follows.
+
+`> npm install @ivan-kalatchev/bootstrap-extended@1.0.1 `
 
 # CDN
 
