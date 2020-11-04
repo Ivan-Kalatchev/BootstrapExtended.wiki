@@ -18,4 +18,25 @@ The checkbox is a HTML component, that presents a boolean (true/false) value.
 
 ## Classes
 
+`be-ch-countainer`
+`be-ch-checkmark`
+
+### Variants
+
+  `be-ch-checkmark-primary`
+
+  `be-ch-checkmark-danger`
+
+  `be-ch-checkmark-warning`
+
+  `be-ch-checkmark-info`
+
+  `be-ch-checkmark-success`
+
 ## Get Value
+
+### JQuery
+
+You can get the value of certain checkbox with JQuery, as it follows below.
+
+`$("#ID").checked`
