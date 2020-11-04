@@ -1,12 +1,12 @@
-The checkbox is a HTML component, that presents a boolean (true/false) value.
+The switch is a HTML component, that presents a boolean (true/false) value.
 
-![Checkboxes](https://raw.githubusercontent.com/Ivan-Kalatchev/BootstrapExtended/main/screenshots/Checkboxes-NotChecked.png)
+![Switch-On](https://raw.githubusercontent.com/Ivan-Kalatchev/BootstrapExtended/main/screenshots/Switch-On.png?raw=true)
 
 # How to use it?
 
 ## Example Code
 
-### Normal checkbox
+### Normal Switch
 
 `<span class="switch">`
 
@@ -33,6 +33,6 @@ The checkbox is a HTML component, that presents a boolean (true/false) value.
 
 ### JQuery
 
-You can get the value of certain checkbox with JQuery, as it follows below.
+You can get the value of certain switch with JQuery, as it follows below.
 
 $("#switch-id")[0].checked
