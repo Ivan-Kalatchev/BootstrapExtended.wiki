@@ -8,12 +8,12 @@ The radio button is a HTML component, that represents a option (a/b/c) value.
 
 ### Normal Radio
 
-`<label class="be-ra-container">`
-
-            <input type="radio" name="radio">
-            <span class="be-ra-checkmark be-ra-checkmark-primary"></span>
-
-`</label>`
+```html
+<label class="be-ra-container">
+    <input type="radio" name="radio">
+    <span class="be-ra-checkmark be-ra-checkmark-primary"></span>
+</label>
+```
 
 ## Classes
 
