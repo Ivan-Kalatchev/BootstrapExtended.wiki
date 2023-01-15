@@ -9,7 +9,8 @@ The drawer is (not) a HTML component, it represents a modal that comes off from 
 
 ### Right drawer
 
-`<div class="modal fade drawer right-align" id="exampleModalRight" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">`
+```html
+<div class="modal fade drawer right-align" id="exampleModalRight" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">`
 
     <div class="modal-dialog" role="document">
         <div class="modal-content">
@@ -29,7 +30,8 @@ The drawer is (not) a HTML component, it represents a modal that comes off from 
         </div>
     </div>
 
-`</div>`
+</div>
+```
 
 ## Classes
 
