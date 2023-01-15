@@ -8,13 +8,12 @@ The checkbox is a HTML component, that presents a boolean (true/false) value.
 
 ### Normal checkbox
 
-`<label class="be-ch-countainer">Primary`
-
+```html
+<label class="be-ch-countainer">Primary
      <input type="checkbox" checked="checked">
-
      <span class="be-ch-checkmark be-ch-checkmark-primary"></span>
-
-`</label>`
+</label>
+```
 
 ## Classes
 
