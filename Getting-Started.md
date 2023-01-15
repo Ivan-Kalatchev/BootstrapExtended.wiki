@@ -16,10 +16,9 @@ BootstrapExtended is also available on GitHub Packages, you can download it as i
 
 BootstrapExtended is available on JSDelivr. You can use it in your HTML from there, like shown below.
 
-`<head>`
-
-   `<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ivan-kalatchev/bootstrapextended@1.0.0/prod/bootstrap-extended.min.css">`
-
-   `<script src="https://cdn.jsdelivr.net/gh/ivan-kalatchev/bootstrapextended@1.0.0/prod/bootstrap-extended.min.js"></script> `
-
-`</head> `
+```html
+<head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ivan-kalatchev/bootstrapextended@1.0.0/prod/bootstrap-extended.min.css">
+   <script src="https://cdn.jsdelivr.net/gh/ivan-kalatchev/bootstrapextended@1.0.0/prod/bootstrap-extended.min.js"></script> 
+</head>
+```
