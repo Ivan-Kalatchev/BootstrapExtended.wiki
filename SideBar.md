@@ -8,7 +8,8 @@ The SideBar is (not) a HTML component, that presents a menu.
 
 ### Normal sidebar
 
-`<div id="wrapper">`
+```html
+<div id="wrapper">
 
     <!-- Sidebar -->
     <div id="sidebar-wrapper">
@@ -56,7 +57,8 @@ The SideBar is (not) a HTML component, that presents a menu.
     . Content
     .
 
-`</div>`
+</div>
+```
 
 ## Classes
 
