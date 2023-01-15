@@ -8,13 +8,12 @@ The callout is (not) a HTML component, it represents a simple _'information'_ ca
 
 ### Primary Callout
 
-`<div class="callout callout-primary" style="max-width: 15rem; display: inline-block; margin-right: .3rem;">`
-
+```html
+<div class="callout callout-primary" style="max-width: 15rem; display: inline-block; margin-right: .3rem;">
             <h4>Primary Callout</h4>
-
             This is a default callout's content.
-
-`</div>`
+</div>
+```
 
 ## Classes
 
